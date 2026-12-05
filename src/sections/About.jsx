@@ -116,14 +116,14 @@ export default function About() {
                             </p>
 
                             <p className="mt-2 text-4xl font-bold text-white"> 
-                                8.20
+                                8.34
                                 <span className="ml-2 text-sm font-normal text-violet-400">
                                     / 10
                                 </span>
                             </p>
 
                             <p className="mt-2 text-xs text-zinc-500">
-                                Through Semester III
+                                Through Semester IV
                             </p>
                         </div>
                     </motion.div>

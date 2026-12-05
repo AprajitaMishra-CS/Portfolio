@@ -11,9 +11,9 @@ const highlights = [
     },
     {
         icon: Trophy,
-        number: "8.20",
+        number: "8.34",
         title: "Academic Performance",
-        description: "CGPA achieved through Semester III, reflecting consistent academic progress.",
+        description: "CGPA achieved through Semester IV, reflecting consistent academic progress.",
         accent: "from-blue-500/20 to-cyan-500/5",
     },
     {
